@@ -1,0 +1,44 @@
+{
+    "name": "mhaggag/laravel-weather",
+    "description": "A Laravel package for fetching weather data via Open-Meteo API.",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "MHaggag\\LaravelWeather\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "MHaggag\\LaravelWeather\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "MHaggag\\LaravelWeather\\WeatherServiceProvider"
+            ],
+            "aliases": {
+                "Weather": "MHaggag\\LaravelWeather\\Facades\\Weather"
+            }
+        }
+    },
+    "require": {
+        "php": ">=8.2",
+        "illuminate/cache": ">=11.0",
+        "illuminate/http": ">=11.0",
+        "illuminate/log": ">=11.0",
+        "illuminate/support": ">=11.0",
+        "illuminate/translation": ">=11.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": ">=9.0",
+        "phpunit/phpunit": ">=10.5"
+    },
+    "scripts": {
+        "test": "vendor/bin/phpunit"
+    },
+    "config": {
+        "sort-packages": true
+    }
+}
