@@ -3,6 +3,12 @@
     "description": "A Laravel package for fetching weather data via Open-Meteo API.",
     "type": "library",
     "license": "MIT",
+    "authors": [
+        {
+            "name": "Mahmoud Haggag",
+            "email": "mahmoudhaggag641@gmail.com"
+        }
+    ],
     "autoload": {
         "psr-4": {
             "MHaggag\\LaravelWeather\\": "src/"
